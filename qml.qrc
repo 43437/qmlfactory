@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>ListUser.qml</file>
+        <file>BaseCtr.qml</file>
+        <file>Animate.qml</file>
+        <file>TableUser.qml</file>
+        <file>GridUser.qml</file>
+        <file>RowLayoutUser.qml</file>
+        <file>StackUser.qml</file>
+    </qresource>
+</RCC>
